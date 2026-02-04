@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Gradle Imported" enabled="true">
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.30/f195ee86e6c896ea47a1d39defbe20eb59cd149d/lombok-1.18.30.jar" />
+        </processorPath>
+        <module name="com.example.spring-discovery.main" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="gamified-habit-tracker" target="21" />
+      <module name="gamified-habit-tracker.main" target="21" />
+      <module name="gamified-habit-tracker.test" target="21" />
+      <module name="spring-discovery-getway" target="21" />
+      <module name="spring-discovery-getway.main" target="21" />
+      <module name="spring-discovery-getway.test" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="auth-service" options="-parameters" />
+      <module name="auth-service.main" options="-parameters" />
+      <module name="auth-service.test" options="-parameters" />
+      <module name="com.example.spring-discovery" options="-parameters" />
+      <module name="com.example.spring-discovery.main" options="-parameters" />
+      <module name="com.example.spring-discovery.test" options="-parameters" />
+      <module name="gamified-habit-tracker" options="-parameters" />
+      <module name="gamified-habit-tracker.main" options="-parameters" />
+      <module name="gamified-habit-tracker.test" options="-parameters" />
+      <module name="spring-discovery" options="-parameters" />
+      <module name="spring-discovery-gateway" options="-parameters" />
+      <module name="spring-discovery-gateway.main" options="-parameters" />
+      <module name="spring-discovery-gateway.test" options="-parameters" />
+      <module name="spring-discovery-getway" options="-parameters" />
+      <module name="spring-discovery-getway.main" options="-parameters" />
+      <module name="spring-discovery-getway.test" options="-parameters" />
+      <module name="spring-discovery.main" options="-parameters" />
+      <module name="spring-discovery.test" options="-parameters" />
+    </option>
+  </component>
+</project>
